@@ -10,7 +10,9 @@
       "scriptureRef": "JHN.3.16",
       "durationSeconds": 1800,
       "audioUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/audio/sermons/________________________-2026-07-17.mp3",
-      "description": ""
+      "description": "",
+      "albumCoverUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/images/sermon_albums/IMG-20261215-WA0020.jpg",
+      "thumbnailUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/images/sermons/Picsart_26-09-13_19-16-37-847.png"
     }
   ]
 }
