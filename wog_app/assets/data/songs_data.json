@@ -1,3 +1,25 @@
 {
-  "songs": []
+  "songs": [
+    {
+      "id": "song_001_1797318341963",
+      "number": 1,
+      "titleTelugu": "సత్యదేవుని సుతుడు క్రీస్తు",
+      "titleEnglish": "Satya devuni suthudu kreesthu",
+      "artist": "WOG Worship Team",
+      "category": "స్తుతి ఆరాధన / Praise & Worship",
+      "musicalKey": "G Major",
+      "tempo": "4/4 Worship",
+      "durationSeconds": 180,
+      "audioUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/audio/songs/_______________Remastered_.mp3",
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Em"
+      ],
+      "lyricsTelugu": "",
+      "lyricsTranslit": "",
+      "lyricsEnglish": ""
+    }
+  ]
 }
