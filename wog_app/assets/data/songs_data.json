@@ -20,6 +20,27 @@
       "lyricsTelugu": "",
       "lyricsTranslit": "",
       "lyricsEnglish": ""
+    },
+    {
+      "id": "song_002_1797318740907",
+      "number": 2,
+      "titleTelugu": "క్రీస్తు సామ్రాజ్యం",
+      "titleEnglish": "Kreesthu samrajyam",
+      "artist": "WOG Worship Team",
+      "category": "స్తుతి ఆరాధన / Praise & Worship",
+      "musicalKey": "G Major",
+      "tempo": "4/4 Worship",
+      "durationSeconds": 180,
+      "audioUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/audio/songs/_________________Whisper-Soft_Melodic_Version___1_.mp3",
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Em"
+      ],
+      "lyricsTelugu": "",
+      "lyricsTranslit": "",
+      "lyricsEnglish": ""
     }
   ]
 }
