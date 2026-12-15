@@ -1,0 +1,40 @@
+{
+  "sessions": [
+    {
+      "id": "live_01",
+      "title": "Evening Telugu & English Prayer Room",
+      "titleTelugu": "సాయంత్రపు ప్రార్థన మరియు వాక్య ధ్యానం",
+      "host": "Pastor Samuel Raj & Worship Team",
+      "platform": "Jitsi Meet (WebRTC)",
+      "joinUrl": "https://meet.jit.si/WorldOfGodPrayerRoom",
+      "scheduleTime": "Live Now • Daily 7:30 PM IST",
+      "isLiveNow": true,
+      "participantCount": 142,
+      "description": "Interactive online prayer fellowship with bilingual scripture meditation and praise."
+    },
+    {
+      "id": "live_02",
+      "title": "Sunday Worship Service & Word",
+      "titleTelugu": "ఆదివారపు ఆరాధన మరియు దైవ సందేశం",
+      "host": "Rev. David Krupa",
+      "platform": "YouTube Live",
+      "joinUrl": "https://www.youtube.com/results?search_query=Telugu+Christian+Worship+Live",
+      "scheduleTime": "Sunday • 9:30 AM IST",
+      "isLiveNow": false,
+      "participantCount": 0,
+      "description": "Weekly Sunday congregation worship stream with Telugu & English subtitles."
+    },
+    {
+      "id": "live_03",
+      "title": "Midweek Inductive Bible Study",
+      "titleTelugu": "బుధవారపు బైబిల్ స్టడీ",
+      "host": "Pastor Priscilla Grace",
+      "platform": "Google Meet",
+      "joinUrl": "https://meet.google.com/",
+      "scheduleTime": "Wednesday • 7:00 PM IST",
+      "isLiveNow": false,
+      "participantCount": 0,
+      "description": "Deep verse-by-verse exploration using TSK Cross-References."
+    }
+  ]
+}
