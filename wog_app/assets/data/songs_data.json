@@ -47,6 +47,30 @@
       "lyricsTelugu": "",
       "lyricsTranslit": "",
       "lyricsEnglish": ""
+    },
+    {
+      "id": "song_003_1797352831385",
+      "number": 3,
+      "titleTelugu": "రక్షణ",
+      "titleEnglish": "Rakshana",
+      "artist": "WOG Worship Team",
+      "category": "స్తుతి ఆరాధన / Praise & Worship",
+      "musicalKey": "G Major",
+      "tempo": "4/4 Worship",
+      "durationSeconds": 180,
+      "audioUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/audio/songs/______122.mp3__1_.mp3",
+      "album": "రక్షణ",
+      "albumCoverUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/images/albums/455864896_1795621889828732.png",
+      "thumbnailUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/images/songs/WOG__World_of_God_Logo__1_.png",
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Em"
+      ],
+      "lyricsTelugu": "",
+      "lyricsTranslit": "",
+      "lyricsEnglish": ""
     }
   ]
 }
