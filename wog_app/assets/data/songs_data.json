@@ -1,3 +1,28 @@
 {
-  "songs": []
+  "songs": [
+    {
+      "id": "song_001_1797321742752",
+      "number": 1,
+      "titleTelugu": "సత్యదేవుని సుతుడు",
+      "titleEnglish": "Satya devuni suthudu",
+      "artist": "WOG Worship Team",
+      "category": "స్తుతి ఆరాధన / Praise & Worship",
+      "musicalKey": "G Major",
+      "tempo": "4/4 Worship",
+      "durationSeconds": 180,
+      "audioUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/audio/songs/_______________Remastered_.mp3",
+      "album": "2026",
+      "albumCoverUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/images/albums/file_00000000b5408211b10535a698d6dcb3.png",
+      "thumbnailUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/images/songs/file_00000000892882118b99680e4eaa70db.png",
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Em"
+      ],
+      "lyricsTelugu": "",
+      "lyricsTranslit": "",
+      "lyricsEnglish": ""
+    }
+  ]
 }
