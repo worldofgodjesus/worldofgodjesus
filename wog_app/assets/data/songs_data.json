@@ -41,6 +41,27 @@
       "lyricsTelugu": "",
       "lyricsTranslit": "",
       "lyricsEnglish": ""
+    },
+    {
+      "id": "song_003_1797319423491",
+      "number": 3,
+      "titleTelugu": "మనకంటూ ఏముందని",
+      "titleEnglish": "Manakantu emundhani",
+      "artist": "WOG Worship Team",
+      "category": "స్తుతి ఆరాధన / Praise & Worship",
+      "musicalKey": "G Major",
+      "tempo": "4/4 Worship",
+      "durationSeconds": 180,
+      "audioUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/audio/songs/______________.mp3",
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Em"
+      ],
+      "lyricsTelugu": "",
+      "lyricsTranslit": "",
+      "lyricsEnglish": ""
     }
   ]
 }
