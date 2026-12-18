@@ -10,7 +10,9 @@
       "scriptureRef": "JHN.3.16",
       "durationSeconds": 1800,
       "audioUrl": "",
-      "description": ""
+      "description": "",
+      "album": "సువార్త ప్రయాణాలు",
+      "albumCoverUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/images/sermon_albums/IMG-20260801-WA0016.jpg"
     },
     {
       "id": "sermon_1797573921588",
@@ -22,7 +24,9 @@
       "scriptureRef": "JHN.3.16",
       "durationSeconds": 1800,
       "audioUrl": "",
-      "description": ""
+      "description": "",
+      "album": "ధర్మశాస్త్రం",
+      "albumCoverUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/images/sermon_albums/IMG-20261213-WA0030.jpg"
     },
     {
       "id": "sermon_1797573829042",
@@ -34,7 +38,8 @@
       "scriptureRef": "JHN.3.16",
       "durationSeconds": 1800,
       "audioUrl": "",
-      "description": ""
+      "description": "",
+      "album": "బైబిల్ పుస్తకాల వివరణ"
     },
     {
       "id": "sermon_1797573789391",
@@ -46,7 +51,9 @@
       "scriptureRef": "JHN.3.16",
       "durationSeconds": 1800,
       "audioUrl": "",
-      "description": ""
+      "description": "",
+      "album": "ప్రకటన గ్రంధం వివరణ",
+      "albumCoverUrl": "https://raw.githubusercontent.com/worldofgodjesus/worldofgodjesus/main/wog_app/assets/images/sermon_albums/IMG-20261030-WA0006.jpg"
     },
     {
       "id": "sermon_1797573736504",
@@ -58,7 +65,8 @@
       "scriptureRef": "JHN.3.16",
       "durationSeconds": 1800,
       "audioUrl": "",
-      "description": ""
+      "description": "",
+      "album": "Sunday Word"
     },
     {
       "id": "sermon_1797573723669",
@@ -70,7 +78,8 @@
       "scriptureRef": "JHN.3.16",
       "durationSeconds": 1800,
       "audioUrl": "",
-      "description": ""
+      "description": "",
+      "album": "Sunday Word"
     },
     {
       "id": "sermon_1797320621874",
