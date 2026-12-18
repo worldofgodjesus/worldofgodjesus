@@ -1,6 +1,78 @@
 {
   "sermons": [
     {
+      "id": "sermon_1797573892890",
+      "title": "ధర్మశాస్త్రం",
+      "speaker": "",
+      "series": "Sunday Word",
+      "topic": "Faith",
+      "language": "Telugu / English",
+      "scriptureRef": "JHN.3.16",
+      "durationSeconds": 1800,
+      "audioUrl": "",
+      "description": ""
+    },
+    {
+      "id": "sermon_1797573874973",
+      "title": "బైబిల్ చరిత్ర",
+      "speaker": "",
+      "series": "Sunday Word",
+      "topic": "Faith",
+      "language": "Telugu / English",
+      "scriptureRef": "JHN.3.16",
+      "durationSeconds": 1800,
+      "audioUrl": "",
+      "description": ""
+    },
+    {
+      "id": "sermon_1797573829042",
+      "title": "మత్తయి సువార్త వివరణ",
+      "speaker": "",
+      "series": "బైబిల్ పుస్తకాల వివరణ",
+      "topic": "Faith",
+      "language": "Telugu / English",
+      "scriptureRef": "JHN.3.16",
+      "durationSeconds": 1800,
+      "audioUrl": "",
+      "description": ""
+    },
+    {
+      "id": "sermon_1797573789391",
+      "title": "సూర్యుని ధరించిన స్త్రీ",
+      "speaker": "",
+      "series": "ప్రకటన గ్రంధం వివరణ",
+      "topic": "Faith",
+      "language": "Telugu / English",
+      "scriptureRef": "JHN.3.16",
+      "durationSeconds": 1800,
+      "audioUrl": "",
+      "description": ""
+    },
+    {
+      "id": "sermon_1797573736504",
+      "title": "సూర్యుని ధరించిన స్త్రీ",
+      "speaker": "",
+      "series": "Sunday Word",
+      "topic": "Faith",
+      "language": "Telugu / English",
+      "scriptureRef": "JHN.3.16",
+      "durationSeconds": 1800,
+      "audioUrl": "",
+      "description": ""
+    },
+    {
+      "id": "sermon_1797573723669",
+      "title": "666",
+      "speaker": "",
+      "series": "Sunday Word",
+      "topic": "Faith",
+      "language": "Telugu / English",
+      "scriptureRef": "JHN.3.16",
+      "durationSeconds": 1800,
+      "audioUrl": "",
+      "description": ""
+    },
+    {
       "id": "sermon_1797320621874",
       "title": "దేవుణ్ణి ఎలా ప్రేమించాలి?",
       "speaker": "రాజేష్",
