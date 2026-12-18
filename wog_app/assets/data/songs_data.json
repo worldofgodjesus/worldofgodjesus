@@ -71,6 +71,46 @@
       "lyricsTelugu": "",
       "lyricsTranslit": "",
       "lyricsEnglish": ""
+    },
+    {
+      "id": "song_004_1797573475174",
+      "number": 4,
+      "titleTelugu": "నిజ రక్షణ",
+      "titleEnglish": "నిజ రక్షణ",
+      "artist": "WOG Worship Team",
+      "category": "స్తుతి ఆరాధన / Praise & Worship",
+      "musicalKey": "G Major",
+      "tempo": "4/4 Worship",
+      "durationSeconds": 180,
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Em"
+      ],
+      "lyricsTelugu": "",
+      "lyricsTranslit": "",
+      "lyricsEnglish": ""
+    },
+    {
+      "id": "song_005_1797573486596",
+      "number": 5,
+      "titleTelugu": "దేవా తండ్రి",
+      "titleEnglish": "దేవా తండ్రి",
+      "artist": "WOG Worship Team",
+      "category": "స్తుతి ఆరాధన / Praise & Worship",
+      "musicalKey": "G Major",
+      "tempo": "4/4 Worship",
+      "durationSeconds": 180,
+      "chords": [
+        "G",
+        "C",
+        "D",
+        "Em"
+      ],
+      "lyricsTelugu": "",
+      "lyricsTranslit": "",
+      "lyricsEnglish": ""
     }
   ]
 }
